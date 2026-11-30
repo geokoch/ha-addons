@@ -95,6 +95,11 @@ er. Das Protokoll nennt je Foto die Dauer beider Schritte („Fotoerkennung: Fot
 ms“).
 
 - Komponenten mit sicherem Treffer sind vorausgewählt; unsichere Mengen tragen „geschätzt“.
+- Claude bekommt neben dem Foto die Namen der eigenen Rezepte, der eigenen Lebensmittel und der
+  Favoriten und ordnet sie direkt zu – das eigene Produkt statt des allgemeinen BLS-Eintrags.
+- **„Stimmt etwas nicht? Hinweis geben und neu auswerten“:** kurze Angabe zum Foto, z. B. „halbe
+  Portion, mit Kokosmilch“ oder „200 g Reis“. Der Hinweis geht dem Augenschein vor und wird wie das
+  Foto nur zur Auswertung an Claude geschickt, nicht gespeichert.
 - Pro Komponente: anderen Treffer wählen, „Anderes Lebensmittel suchen“, Menge ±10 g, abhaken.
 - Speichern legt alle gewählten Komponenten als Einträge einer Mahlzeit an; „Rückgängig“ im Toast
   nimmt alle zurück.
