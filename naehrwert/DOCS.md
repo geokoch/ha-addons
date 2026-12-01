@@ -55,7 +55,7 @@ Im Konfigurationsordner liegen nach dem ersten Start:
 
 Über Ingress, ohne Token – die Anmeldung macht Home Assistant:
 
-- **Heute:** kcal-Rest, nächste Mahlzeit, Mahlzeiten; frühere Tage korrigieren (Menge ändern,
+- **Heute:** kcal-Rest, nächste Mahlzeit, Mahlzeiten; frühere Tage korrigieren (Eintrag antippen: Menge, Uhrzeit und Mahlzeit ändern,
   löschen). Die Makro-Karte zeigt zugeklappt fünf kleine Ringe (Eiweiß, Kohlenhydrate, Fett,
   Ballaststoffe, Salz) mit Prozent vom Maximum und Statussymbol; der Pfeil rechts klappt die Balken
   mit Restmengen auf (Balkenende = Maximum, getönte Zone ab Minimum). Der Zustand wird je Gerät
