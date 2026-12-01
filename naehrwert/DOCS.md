@@ -103,6 +103,14 @@ ms“).
 - Pro Komponente: anderen Treffer wählen, „Anderes Lebensmittel suchen“, Menge ±10 g, abhaken.
 - Speichern legt alle gewählten Komponenten als Einträge einer Mahlzeit an; „Rückgängig“ im Toast
   nimmt alle zurück.
+- **„Als Gericht speichern“** legt aus der Auswahl ein eigenes Rezept an (Name vom Foto, das Foto
+  als Hauptfoto, eine Portion) und öffnet es zum Ergänzen. Eingetragen wird dabei nichts; das
+  Gericht steht danach unter Rezepte und lässt sich als Favorit merken, planen und erfassen.
+  Mit den Haken darunter wird es gleich **Favorit** und bzw. oder **gleich eingetragen** (im Plan:
+  geplant) – als ein Posten mit der Summe der Mengen; „Rückgängig“ nimmt nur den Eintrag zurück.
+- **Rezept löschen** steht unten in „Rezept bearbeiten“ (dort auch der Haken „Als Favorit
+  merken“). Es geht nicht, solange das Rezept Zutat eines anderen ist oder im Essensplan steht;
+  Einträge im Tagebuch bleiben erhalten.
 - Das Foto wird nicht gespeichert – weder im Add-on noch in Home Assistant. Anthropic verarbeitet es
   nach seinen API-Bedingungen.
 - Kosten: etwa zwei bis drei Cent je Foto mit Sonnet 5.5 ($2 / $10 je Mio. Tokens, Stand
