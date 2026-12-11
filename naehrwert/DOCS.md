@@ -69,6 +69,11 @@ Im Konfigurationsordner liegen nach dem ersten Start:
   **Heute** stehen die geplanten Posten unter „Noch geplant“; „Gegessen“ trägt sie mit der
   aktuellen Uhrzeit ein (Menge vorher änderbar). Geplantes zählt nie in Tageswerte, Woche oder
   Berichte, solange es nicht gegessen ist
+- **Mahlzeiten einstellen:** Unter *Berichte → Konto → Meine Ziele* (Admins: *Personen*) stehen
+  die Zeitfenster für Frühstück, Mittagessen und Abendessen und die übliche Uhrzeit je Mahlzeit.
+  Danach richtet sich, welcher Mahlzeit ein neuer Eintrag zugeordnet wird (außerhalb der Fenster:
+  Snack) und welche Uhrzeit beim Nachtragen vorgeschlagen wird. „Standard“ setzt zurück. Beim
+  Ändern der Uhrzeit eines Eintrags schlägt die App die passende Mahlzeit vor.
 - **Fehlermeldungen:** Ist die Anmeldung bei Home Assistant abgelaufen (Tab lange offen), sagt die
   App das und bietet „Seite neu laden“ an; ist die App kurz nicht erreichbar (Neustart, Update),
   „Noch einmal versuchen“.
