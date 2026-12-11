@@ -69,6 +69,9 @@ Im Konfigurationsordner liegen nach dem ersten Start:
   **Heute** stehen die geplanten Posten unter „Noch geplant“; „Gegessen“ trägt sie mit der
   aktuellen Uhrzeit ein (Menge vorher änderbar). Geplantes zählt nie in Tageswerte, Woche oder
   Berichte, solange es nicht gegessen ist
+- **Fehlermeldungen:** Ist die Anmeldung bei Home Assistant abgelaufen (Tab lange offen), sagt die
+  App das und bietet „Seite neu laden“ an; ist die App kurz nicht erreichbar (Neustart, Update),
+  „Noch einmal versuchen“.
 - **Rezepte:** ansehen, anlegen, bearbeiten, als Favorit markieren, als PDF, mit Foto. Der
   Umschalter oben wechselt zu **Lebensmittel** (siehe „Eigene Lebensmittel verwalten“) und
   **Supplements**
@@ -108,6 +111,11 @@ ms“).
   Gericht steht danach unter Rezepte und lässt sich als Favorit merken, planen und erfassen.
   Mit den Haken darunter wird es gleich **Favorit** und bzw. oder **gleich eingetragen** (im Plan:
   geplant) – als ein Posten mit der Summe der Mengen; „Rückgängig“ nimmt nur den Eintrag zurück.
+- **Ess- und Teelöffel:** In „Rezept bearbeiten“ hat jede Zutat die Einheit g, EL oder TL. Beim
+  ersten Löffel fragt die App einmal, wie viel **1 Esslöffel** dieses Lebensmittels wiegt
+  (abwiegen oder von der Packung) – geschätzt wird nichts. Der Wert gilt danach für das
+  Lebensmittel in allen Rezepten; 1 TL zählt als ein Drittel. Unter dem Namen steht die gerechnete
+  Menge („= 28 g · 1 EL = 14 g“), ein Tipp darauf ändert das Gewicht je Esslöffel.
 - **Rezept löschen** steht unten in „Rezept bearbeiten“ (dort auch der Haken „Als Favorit
   merken“). Es geht nicht, solange das Rezept Zutat eines anderen ist oder im Essensplan steht;
   Einträge im Tagebuch bleiben erhalten.
