@@ -69,6 +69,12 @@ Im Konfigurationsordner liegen nach dem ersten Start:
   **Heute** stehen die geplanten Posten unter „Noch geplant“; „Gegessen“ trägt sie mit der
   aktuellen Uhrzeit ein (Menge vorher änderbar). Geplantes zählt nie in Tageswerte, Woche oder
   Berichte, solange es nicht gegessen ist
+- **Supplement vom Etikett:** Im Formular „Neues Supplement“ liest **„Etikett fotografieren“**
+  Name, Marke, Einheit, Verzehrempfehlung und Wirkstoffe ab und füllt das Formular vor (braucht
+  `anthropic_api_key`). Claude schreibt nur ab; die App rechnet auf eine Einheit um, z. B. von
+  „pro Tagesdosis (2 Kapseln)“, und sagt das dazu. Was nicht in der Wirkstoffliste steht, wird
+  als „Nicht übernommen“ genannt. Gespeichert wird erst mit dem Knopf unten – vorher bitte mit
+  dem Etikett vergleichen. Nährwerte für „Enthält Energie“ trägst du weiter von Hand ein.
 - **Mahlzeiten einstellen:** Unter *Berichte → Konto → Meine Ziele* (Admins: *Personen*) stehen
   die Zeitfenster für Frühstück, Mittagessen und Abendessen und die übliche Uhrzeit je Mahlzeit.
   Danach richtet sich, welcher Mahlzeit ein neuer Eintrag zugeordnet wird (außerhalb der Fenster:
